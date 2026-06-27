@@ -3,7 +3,6 @@
 #include <iostream>
 
 int main() {
-    // Da bo het thu vien windows.h va SetConsole de tuong thich 100% tren moi he thong console
     RestaurantManager rm;
     rm.loadMenuFromCSV();
 
